@@ -1,5 +1,5 @@
 {% set name = "reprostim" %}
-{% set version = "0.7.38" %}
+{% set version = "0.7.39" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/reprostim-{{ version }}.tar.gz
-  sha256: d1018534f1153160f094997ed56e53253ab30b47be1c4ae720f64b0995da51ea
+  sha256: aa753c68fd9281e641407e07029530efa0a50353be13dfee637abcb61f020556
 
 build:
   noarch: python
